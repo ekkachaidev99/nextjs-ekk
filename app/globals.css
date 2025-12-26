@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  /* Earthy Palette */
+  --background: #F9F8F6; /* Off-white/cream background */
+  --foreground: #1A1A1A; /* Dark charcoal for text */
+  
+  --primary: #556B2F; /* Deep Moss Green */
+  --primary-foreground: #FFFFFF;
+  
+  --secondary: #E8E4D9; /* Sand/Beige */
+  --secondary-foreground: #2C2C2C;
+  
+  --accent: #D4C5A9; /* Muted Gold/Tan */
+  --accent-foreground: #1A1A1A;
+
+  --muted: #F2F0EB;
+  --muted-foreground: #666666;
+
+  --border: #E5E5E5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-dm-sans);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif), serif;
+}
